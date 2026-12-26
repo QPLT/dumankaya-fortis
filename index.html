@@ -7,7 +7,7 @@
 <meta property="og:description" content="Sporkent'te 2+1, 3+1 ve 4+1 daireler. 3B sitede bloğunuzu, katınızı ve dairenizi seçin.">
 <meta property="og:image" content="https://fortis.qtahyaplatinum.com/img/paylas.jpg"><meta property="og:url" content="https://fortis.qtahyaplatinum.com/"><meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="css/fortis.css?v=14">
+<link rel="stylesheet" href="css/fortis.css?v=15">
 </head><body>
 <div id="fon" aria-hidden="true"><i class="bl b1"></i><i class="bl b2"></i><i class="bl b3"></i><img src="img/q-fon.webp" alt="" style="left:6%;top:12%;width:150px;--s:38s;--g:0s"><img src="img/q-fon.webp" alt="" style="left:74%;top:58%;width:230px;--s:52s;--g:-20s"><img src="img/q-fon.webp" alt="" style="left:38%;top:72%;width:110px;--s:44s;--g:-9s"><img src="img/q-fon.webp" alt="" style="left:88%;top:6%;width:120px;--s:48s;--g:-31s"><img src="img/q-fon.webp" alt="" style="left:22%;top:44%;width:190px;--s:60s;--g:-44s"><img src="img/q-fon.webp" alt="" style="left:56%;top:20%;width:90px;--s:36s;--g:-14s"><i class="toz t1"></i><i class="toz t2"></i><i class="toz t3"></i></div>
 <header id="ust"><a href="https://qtahyaplatinum.com" aria-label="Qtahya Platinum ana sayfa"><img src="img/logo.webp" alt="Qtahya Platinum Gayrimenkul"></a>
@@ -40,7 +40,7 @@
 </section>
 
 <section class="b" id="ici" aria-label="Daire içi 3B ve 360° tur"><div class="kap">
- <div class="bas gor"><div><div class="ust-b">Daire içi 3B</div><h2>İçeri buyurun.</h2></div><p>Daire tipini seçin. 360° turda oda çevrenizde döner; daire içi turda odalar sırayla gezilir ve anlatılır.</p></div>
+ <div class="bas gor"><div><div class="ust-b">Daire içi 3B</div><h2>İçeri buyurun.</h2></div><p>Daire tipini seçin. 360° turda çevrenize siz bakarsınız; daire içi turda odalar sırayla gezilir ve anlatılır.</p></div>
  <div class="iciG"><button class="iciB" data-d3="E-8" data-gir="360" aria-label="360° turu açın"><img id="iciF" alt="" loading="lazy" decoding="async"></button>
  <div class="iciY"><div class="iciS" id="iciS"></div><h3 id="iciA"></h3><p id="iciO"></p><ul id="iciL"></ul><div class="iciD"><button class="d a" data-d3="E-8" data-gir="360">360° tur</button><button class="d a" data-d3="E-8" data-gir="tur">Daire içi tur</button><button class="d" data-d3="E-8" data-gir="ic">Kendiniz gezin</button></div></div></div>
 </div></section>
@@ -80,11 +80,11 @@
 <a class="wa" id="wa" href="https://wa.me/905393002407?text=Merhaba%2C%20Dumankaya%20Fortis%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp ile yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg></a>
 
 <dialog id="gez" aria-label="Örnek daire oda oda gezinti"><div class="du"><b id="gezA">Örnek daire E-8</b><span class="dlu">Sürükleyerek çevrenize bakın</span><button class="d" id="gezK">Kapat</button></div><div class="gz"><canvas id="gezC"></canvas><div class="gzf" id="gezF"><img alt="Örnek daire E-8 gerçek fotoğraf" draggable="false"><div class="gzk"></div></div><div class="gzo" id="gezO"></div><p class="gzn" id="gezN">E-8 örnek dairesinin gerçek fotoğraflarından yapay zekâ ile oluşturulan 360° görüntü.</p></div></dialog>
-<dialog id="d3" aria-label="3B daire"><canvas tabindex="0" aria-label="Dairenin 3B görünümü"></canvas><div class="d3e"></div><div class="d3t" aria-live="polite" hidden></div><div class="d3b" aria-live="polite"></div>
-<div class="d3u"><button class="d d3z" hidden>Diğer açı</button><button class="d d3f" hidden>Gerçek fotoğraf</button><button class="d" id="d3K">Kapat</button></div>
-<div class="d3a"><div class="d3o"></div><div class="d3m"><button data-m="kus" aria-pressed="true">Kuş bakışı</button><button data-m="plan" aria-pressed="false">Kat planı</button><button data-m="ic" aria-pressed="false">İçinde yürü</button><button data-c360 aria-pressed="false">360° tur</button><button data-tur aria-pressed="false">Daire içi tur</button></div><p class="d3i"></p><p class="d3n"></p></div>
+<dialog id="d3" aria-label="3B daire"><canvas tabindex="0" aria-label="Dairenin 3B görünümü"></canvas><canvas class="d3g" aria-hidden="true"></canvas><div class="d3e"></div><div class="d3t" aria-live="polite" hidden></div><div class="d3b" aria-live="polite"></div>
+<div class="d3u"><button class="d d3f" hidden>Gerçek fotoğraf</button><button class="d" id="d3K">Kapat</button></div>
+<div class="d3a"><div class="d3o"></div><div class="d3m"><button data-m="kus" aria-pressed="true">Kuş bakışı</button><button data-m="plan" aria-pressed="false">Kat planı</button><button data-m="ic" aria-pressed="false">360° gezin</button><button data-tur aria-pressed="false">Daire içi tur</button></div><p class="d3i"></p><p class="d3n"></p></div>
 <div class="d3y"><span>Daire hazırlanıyor</span><i><b></b></i></div><p class="d3h">3B daire açılamadı. İnternet bağlantınızı kontrol edip yeniden deneyin.</p><div class="d3p"></div></dialog>
 <dialog id="pen"><div class="du"><b id="penA"></b><span class="dlu" id="penN"></span><button class="d" id="penK">Kapat</button></div><div class="ic" id="penI"><button class="ok s" id="penS" aria-label="Önceki">‹</button><button class="ok g" id="penG" aria-label="Sonraki">›</button></div></dialog>
 <script src="veri.js?v=7"></script>
-<script type="module" src="js/fortis.min.js?v=105"></script>
+<script type="module" src="js/fortis.min.js?v=106"></script>
 </body></html>

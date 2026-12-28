@@ -249,3 +249,5 @@ html{background:var(--k0)}body{background:none}
 #fon .toz{position:absolute;left:0;right:0;top:0;height:calc(100% + 900px);background-repeat:repeat;will-change:transform;animation:toz 95s linear infinite}#fon .t2{animation-duration:70s;background-position:310px 0}#fon .t3{animation-duration:52s;background-position:610px 0}
 @keyframes toz{to{transform:translateY(-900px)}}
 #fon img,#fon .bl{will-change:transform}
+
+#sahne.yuruyor #alt,#sahne.yuruyor #etk,#sahne.yuruyor #gunB,#sahne.yuruyor #isikP{display:none!important}

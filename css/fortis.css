@@ -262,3 +262,4 @@ html{background:var(--k0)}body{background:none}
 
 /* telefonda arka plan süsleri durur: sayfa boyu hareketli katmanlar kaydırmayı ağırlaştırıyordu */
 @media(max-width:960px){#fon *,.sahne-ark .h1,.sahne-ark .h2,.sahne-ark .zem::before,.dik .kv::before{animation:none!important}#fon .toz{height:100%;will-change:auto}#fon .t2,#fon .t3,#fon .b3{display:none}#fon img,#fon .bl{will-change:auto}header.dolu{backdrop-filter:none;-webkit-backdrop-filter:none;background:#071022}.gzo button{backdrop-filter:none}}
+.ycip .yg{background:linear-gradient(135deg,#e6c987,#c9a45c);color:#0b1630;border-color:transparent;font-weight:600}.ycip .yg:hover{color:#0b1630}.ycip .yg[aria-busy]{opacity:.6}
